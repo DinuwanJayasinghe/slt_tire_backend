@@ -123,7 +123,7 @@ public class EmailService {
 
             Context context = new Context();
             context.setVariable("requestId", request.getId());
-            context.setVariable("orderLink", "https://tire-frontend.vercel.app/order-tires/" + request.getId());
+            context.setVariable("orderLink", "https://web-production-0c98a.up.railway.app/order-tires/" + request.getId());
 
             String htmlContent = templateEngine.process("email/order-link-notification", context);
             helper.setText(htmlContent, true);
@@ -166,7 +166,7 @@ public class EmailService {
             Context context = new Context();
             context.setVariable("requestId", request.getId());
             context.setVariable("request", request);
-            context.setVariable("reviewUrl", "https://tire-frontend.vercel.app/manager?requestId=" + request.getId());
+            context.setVariable("reviewUrl", "https://web-production-0c98a.up.railway.app/manager?requestId=" + request.getId());
 
             // Process the template
             String emailContent = templateEngine.process("email/request-notification", context);
@@ -200,7 +200,7 @@ public class EmailService {
             Context context = new Context();
             context.setVariable("requestId", request.getId());
             context.setVariable("request", request);
-            context.setVariable("ttoDashboardUrl", "https://tire-frontend.vercel.app/tto/view-request?id=" + request.getId());
+            context.setVariable("ttoDashboardUrl", "https://web-production-0c98a.up.railway.app/tto/view-request?id=" + request.getId());
             logger.debug("Template context prepared for request: {}", request.getId());
 
             // Process the template
@@ -254,8 +254,8 @@ public class EmailService {
             Context context = new Context();
             context.setVariable("request", request);
             context.setVariable("approvalDate", new Date().toString());
-            context.setVariable("engineerDashboardUrl", "https://tire-frontend.vercel.app/engineer");
-            context.setVariable("requestReviewUrl", "https://tire-frontend.vercel.app/engineer?requestId=" + request.getId());
+            context.setVariable("engineerDashboardUrl", "https://web-production-0c98a.up.railway.app/engineer");
+            context.setVariable("requestReviewUrl", "https://web-production-0c98a.up.railway.app/engineer?requestId=" + request.getId());
 
             // Process the template
             String emailContent = templateEngine.process("email/engineer-notification", context);

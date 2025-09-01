@@ -1,7 +1,7 @@
 # Complete Email Workflow Test
 Write-Host "=== Complete Email Workflow Test ===" -ForegroundColor Cyan
 
-$baseUrl = "https://tirebackend-production.up.railway.app/api/tire-requests"
+$baseUrl = "https://web-production-0c98a.up.railway.app/api/tire-requests"
 
 # Create test request
 $testRequest = @{

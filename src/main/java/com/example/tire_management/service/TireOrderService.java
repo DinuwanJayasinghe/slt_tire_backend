@@ -55,7 +55,7 @@ public class TireOrderService {
         TireOrder savedOrder = repository.save(order);
 
         // send email to seller
-        String link = "http://localhost:3001/seller-dashboard?vendorEmail=" + sellerEmail;
+        String link = "https://web-production-0c98a.up.railway.app/seller-dashboard?vendorEmail=" + sellerEmail;
         String message = "Hello,\n\nYou have a new tire order from: " + order.getUserEmail()
                 + "\n\nView: " + link + "\n\nThanks!";
         emailService.sendEmail(sellerEmail, "New Tire Order", message);

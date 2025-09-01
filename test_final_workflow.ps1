@@ -1,7 +1,7 @@
 # Enhanced Manager to TTO Email Workflow Test
 Write-Host "=== Testing Enhanced Manager to TTO Email Workflow ===" -ForegroundColor Cyan
 
-$baseUrl = "https://tirebackend-production.up.railway.app/api/tire-requests"
+$baseUrl = "https://web-production-0c98a.up.railway.app/api/tire-requests"
 
 # Test 1: Check manager approved requests
 Write-Host "1. Checking for Manager Approved requests..." -ForegroundColor Green

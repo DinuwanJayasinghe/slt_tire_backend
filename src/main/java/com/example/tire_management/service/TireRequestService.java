@@ -109,7 +109,7 @@ public class TireRequestService {
 
 
     public String createApprovalEmailTemplate(String requestId, String vehicleNo) {
-        String orderLink = "http://localhost:3001/order-tires/" + requestId;
+        String orderLink = "https://web-production-0c98a.up.railway.app/order-tires/" + requestId;
 
         return "<html>"
                 + "<body>"

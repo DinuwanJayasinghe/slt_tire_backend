@@ -1,5 +1,5 @@
 # Create test request and test TTO email
-$baseUrl = "https://tirebackend-production.up.railway.app/api/tire-requests"
+$baseUrl = "https://web-production-0c98a.up.railway.app/api/tire-requests"
 
 Write-Host "=== Testing Manager Approval TTO Email ===" -ForegroundColor Magenta
 

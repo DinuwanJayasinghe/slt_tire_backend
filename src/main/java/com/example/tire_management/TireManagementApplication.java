@@ -19,7 +19,7 @@ public class TireManagementApplication {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/api/tire_orders")
-                        .allowedOrigins("http://localhost:3001")
+                        .allowedOrigins("https://web-production-0c98a.up.railway.app")
                         .allowedMethods("GET", "POST", "PUT", "DELETE");
             }
         };

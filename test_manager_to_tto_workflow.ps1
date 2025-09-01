@@ -4,7 +4,7 @@
 Write-Host "=== Testing Manager to TTO Email Workflow ===" -ForegroundColor Cyan
 Write-Host "Date: $(Get-Date)" -ForegroundColor Yellow
 
-$baseUrl = "https://tirebackend-production.up.railway.app/api/tire-requests"
+$baseUrl = "https://web-production-0c98a.up.railway.app/api/tire-requests"
 
 # Test 1: Check if there are pending requests for manager approval
 Write-Host "`n1. Checking pending requests for manager..." -ForegroundColor Green

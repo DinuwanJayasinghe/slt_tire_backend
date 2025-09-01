@@ -28,7 +28,7 @@ import com.example.tire_management.service.TireOrderService;
 
 @RestController
 @RequestMapping("/api/tire-orders")
-@CrossOrigin(origins = {"http://localhost:3000", "http://localhost:3001"})
+@CrossOrigin(origins = {"https://web-production-0c98a.up.railway.app"})
 public class TireOrderController {
 
     @Autowired

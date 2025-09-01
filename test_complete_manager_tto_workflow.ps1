@@ -4,7 +4,7 @@
 Write-Host "=== Complete Manager to TTO Email Workflow Test ===" -ForegroundColor Cyan
 Write-Host "Date: $(Get-Date)" -ForegroundColor Yellow
 
-$baseUrl = "https://tirebackend-production.up.railway.app/api/tire-requests"
+$baseUrl = "https://web-production-0c98a.up.railway.app/api/tire-requests"
 
 # Test 1: Create a new test request
 Write-Host "`n1. Creating a new test request..." -ForegroundColor Green

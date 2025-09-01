@@ -1,7 +1,7 @@
 # Test Engineer Dashboard Workflow After TTO Approval
 # This script tests the complete workflow from TTO approval to Engineer dashboard viewing
 
-$baseUrl = "https://tirebackend-production.up.railway.app/api/tire-requests"
+$baseUrl = "https://web-production-0c98a.up.railway.app/api/tire-requests"
 
 Write-Host "=== Testing Engineer Dashboard Workflow ===" -ForegroundColor Green
 

@@ -23,7 +23,7 @@
     <p>Please click the button below to review and confirm or reject this order:</p>
 
     <p>
-        <a href="http://localhost:3001/seller-dashboard/order/688111dbf1fb805f7e7f0930"
+        <a th:href="@{'https://web-production-0c98a.up.railway.app/seller-dashboard/order/' + ${orderId}}"
             style="display:inline-block; padding:10px 20px; background:#2e6c80; color:white; text-decoration:none; border-radius:5px;">
             Review Order
         </a>
